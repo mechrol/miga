@@ -1,5 +1,7 @@
 # Miga — tłumacz polskiego alfabetu palcowego
 
+Licencja: **MIT OR Apache-2.0** (dwulicencyjnie, zob. `LICENSE-MIT` i `LICENSE-APACHE`).
+
 **Prototyp – rozpoznaje alfabet palcowy po Twojej kalibracji; nie jest tłumaczem PJM.**
 
 Lokalne narzędzie do kalibracji kształtów jednej dłoni, składania tekstu i nauki 36 znaków z dostarczonej tablicy „migowe love”. Bez gotowych danych liter i bez udawanych predykcji. Pojedyncza ilustracja to wzór dla człowieka, nie dane treningowe.
