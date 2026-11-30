@@ -1,0 +1,1298 @@
+[
+  {
+    "schema_version": 1,
+    "id": "a",
+    "set": 1,
+    "order": 1,
+    "letter": "A",
+    "keyword": "Auto",
+    "docx_handshape_text": "Zaciśnij cztery palce w pięść. Kciuk ułóż z boku zaciśniętych palców, zgodnie z rysunkiem A. Utrzymuj pięść nieruchomo.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba otwiera drzwi samochodu.",
+    "voiceover_pl": "A jak auto! Poznaj pierwszy znak i rozpocznij przygodę z językiem migowym!",
+    "reference_image": {
+      "file": "/alphabet/a.png",
+      "crop": {
+        "row": 1,
+        "col": 1
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "a-ogonek",
+    "set": 1,
+    "order": 2,
+    "letter": "Ą",
+    "keyword": "Pąk",
+    "docx_handshape_text": "Uformuj pięść jak w znaku A, następnie ustaw kciuk w pozycji pokazanej na drugim rysunku tablicy. Nie dodawaj ruchu całej ręki.",
+    "motion": {
+      "type": "loop",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx nie opisuje ruchu lub mówi „bez ruchu”; tablica ma strzałkę pętli.",
+    "scene": "Ogrodnik pokazuje pąk kwiatu.",
+    "voiceover_pl": "Ą jak pąk! Zobacz, jak jeden mały znak otwiera świat komunikacji!",
+    "reference_image": {
+      "file": "/alphabet/a-ogonek.png",
+      "crop": {
+        "row": 1,
+        "col": 2
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "b",
+    "set": 1,
+    "order": 3,
+    "letter": "B",
+    "keyword": "Bułka",
+    "docx_handshape_text": "Wyprostuj cztery palce i trzymaj je blisko siebie. Kciuk złóż w poprzek wnętrza dłoni. Dłoń ustaw pionowo. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Klient wybiera świeżą bułkę w piekarni.",
+    "voiceover_pl": "B jak bułka! Naucz się znaku B i podziel się wiedzą z innymi!",
+    "reference_image": {
+      "file": "/alphabet/b.png",
+      "crop": {
+        "row": 1,
+        "col": 3
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "c",
+    "set": 1,
+    "order": 4,
+    "letter": "C",
+    "keyword": "Cukier",
+    "docx_handshape_text": "Uformuj dłoń w kształt litery C. Palce są lekko zakrzywione, kciuk skierowany naprzeciw palców. Zachowaj widoczną przestrzeń pomiędzy nimi. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba dodaje cukier do herbaty.",
+    "voiceover_pl": "C jak cukier! Poznaj znak C. Komunikacja zaczyna się od małych rzeczy!",
+    "reference_image": {
+      "file": "/alphabet/c.png",
+      "crop": {
+        "row": 1,
+        "col": 4
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "ch",
+    "set": 1,
+    "order": 5,
+    "letter": "CH",
+    "keyword": "Chleb",
+    "docx_handshape_text": "Ustaw palce i kciuk w konfiguracji pokazanej przy CH na tablicy. Zachowaj wyraźne zakrzywienie palców. Następnie wykonaj krótki ruch dłoni w dół, zgodnie ze strzałką.",
+    "motion": {
+      "type": "down",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Rodzina dzieli się chlebem przy śniadaniu.",
+    "voiceover_pl": "CH jak chleb! Poznaj znak CH i ucz się razem z rodziną!",
+    "reference_image": {
+      "file": "/alphabet/ch.png",
+      "crop": {
+        "row": 1,
+        "col": 5
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "cz",
+    "set": 1,
+    "order": 6,
+    "letter": "CZ",
+    "keyword": "Czapka",
+    "docx_handshape_text": "Odtwórz układ palców z rysunku CZ. Utrzymaj charakterystyczne zagięcie palców i ustawienie kciuka. Wykonaj ruch zaznaczony na tablicy, nie zmieniając układu palców.",
+    "motion": {
+      "type": "cross",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx mówi „ruch zgodnie z tablicą”; tablica pokazuje skrzyżowane strzałki.",
+    "scene": "Dziecko zakłada czapkę przed wyjściem.",
+    "voiceover_pl": "CZ jak czapka! Każdy dzień to dobra okazja do nauki nowego znaku!",
+    "reference_image": {
+      "file": "/alphabet/cz.png",
+      "crop": {
+        "row": 1,
+        "col": 6
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "c-kreska",
+    "set": 2,
+    "order": 7,
+    "letter": "Ć",
+    "keyword": "Ćwiczenia",
+    "docx_handshape_text": "Ustaw palce w układzie przedstawionym przy Ć. Zachowaj zakrzywione palce i wyraźnie wysunięty kciuk. Wykonaj krótki ruch w dół, zgodnie ze strzałką.",
+    "motion": {
+      "type": "down",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba wykonuje poranne ćwiczenia.",
+    "voiceover_pl": "Ć jak ćwiczenia! Ucz się, ćwicz i przekazuj wiedzę dalej!",
+    "reference_image": {
+      "file": "/alphabet/c-kreska.png",
+      "crop": {
+        "row": 2,
+        "col": 1
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "d",
+    "set": 2,
+    "order": 8,
+    "letter": "D",
+    "keyword": "Dom",
+    "docx_handshape_text": "Wyprostuj palec wskazujący pionowo. Pozostałe palce zegnij w kierunku wnętrza dłoni. Kciuk ułóż przy zgiętych palcach. Dłoń pozostaje nieruchoma.",
+    "motion": {
+      "type": "up_curved",
+      "confidence": "low",
+      "needs_review": true
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx mówi „bez ruchu”; tablica ma strzałki.",
+    "scene": "Osoba wraca do domu i wita domowników.",
+    "voiceover_pl": "D jak dom! Zacznij naukę języka migowego od swojego otoczenia!",
+    "reference_image": {
+      "file": "/alphabet/d.png",
+      "crop": {
+        "row": 2,
+        "col": 2
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "e",
+    "set": 2,
+    "order": 9,
+    "letter": "E",
+    "keyword": "Ekran",
+    "docx_handshape_text": "Zegnij palce w kierunku wnętrza dłoni, tak aby ich opuszki były skierowane do kciuka. Ułóż palce równolegle, zgodnie z rysunkiem E. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Dziecko ogląda film edukacyjny na tablecie.",
+    "voiceover_pl": "E jak ekran! Technologia i gesty mogą pomagać nam się porozumiewać!",
+    "reference_image": {
+      "file": "/alphabet/e.png",
+      "crop": {
+        "row": 2,
+        "col": 3
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "e-ogonek",
+    "set": 2,
+    "order": 10,
+    "letter": "Ę",
+    "keyword": "Gęś",
+    "docx_handshape_text": "Zachowaj układ palców jak przy E, ale ustaw kciuk zgodnie z drugim rysunkiem. Nie zamieniaj tego znaku na zwykłe E.",
+    "motion": {
+      "type": "loop",
+      "confidence": "low",
+      "needs_review": true
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx nie opisuje ruchu lub mówi „bez ruchu”; tablica ma strzałkę pętli.",
+    "scene": "Dzieci obserwują gęś na wiejskim podwórku.",
+    "voiceover_pl": "Ę jak gęś! Poznawaj polskie znaki i dziel się nimi!",
+    "reference_image": {
+      "file": "/alphabet/e-ogonek.png",
+      "crop": {
+        "row": 2,
+        "col": 4
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "f",
+    "set": 2,
+    "order": 11,
+    "letter": "F",
+    "keyword": "Fotel",
+    "docx_handshape_text": "Zbliż kciuk do palca wskazującego, tworząc zamknięte lub prawie zamknięte oczko. Pozostałe trzy palce wyprostuj i skieruj ku górze.",
+    "motion": {
+      "type": "diagonal",
+      "confidence": "low",
+      "needs_review": true
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx mówi „bez ruchu”; tablica ma strzałki.",
+    "scene": "Osoba siada wygodnie w fotelu.",
+    "voiceover_pl": "F jak fotel! Jeden znak dziennie i coraz więcej rozumiesz!",
+    "reference_image": {
+      "file": "/alphabet/f.png",
+      "crop": {
+        "row": 2,
+        "col": 5
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "g",
+    "set": 2,
+    "order": 12,
+    "letter": "G",
+    "keyword": "Góra",
+    "docx_handshape_text": "Ustaw palce w konfiguracji przedstawionej przy G: dwa palce uniesione i pozostałe odpowiednio zgięte. Nie dodawaj ruchu, którego nie wskazuje tablica.",
+    "motion": {
+      "type": "diagonal",
+      "confidence": "low",
+      "needs_review": true
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx mówi „bez ruchu”; tablica ma strzałki.",
+    "scene": "Turysta wskazuje szczyt góry.",
+    "voiceover_pl": "G jak góra! Odkrywaj nowe możliwości komunikacji!",
+    "reference_image": {
+      "file": "/alphabet/g.png",
+      "crop": {
+        "row": 2,
+        "col": 6
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "h",
+    "set": 3,
+    "order": 13,
+    "letter": "H",
+    "keyword": "Herbata",
+    "docx_handshape_text": "Zegnij palce w charakterystyczny układ pokazany przy H. Kciuk pozostaje przy zgiętych palcach. Po uformowaniu dłoni przesuń ją pionowo w dół, zgodnie ze strzałką.",
+    "motion": {
+      "type": "down",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba nalewa herbatę do filiżanki.",
+    "voiceover_pl": "H jak herbata! Gest może być początkiem rozmowy!",
+    "reference_image": {
+      "file": "/alphabet/h.png",
+      "crop": {
+        "row": 3,
+        "col": 1
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "i",
+    "set": 3,
+    "order": 14,
+    "letter": "I",
+    "keyword": "Igła",
+    "docx_handshape_text": "Wyprostuj palec wskazujący pionowo do góry. Pozostałe palce zamknij w dłoni, kciuk ułóż przy nich. Utrzymuj pozycję bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Krawcowa nawleka igłę.",
+    "voiceover_pl": "I jak igła! Poznawaj język migowy w codziennych sytuacjach!",
+    "reference_image": {
+      "file": "/alphabet/i.png",
+      "crop": {
+        "row": 3,
+        "col": 2
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "j",
+    "set": 3,
+    "order": 15,
+    "letter": "J",
+    "keyword": "Jabłko",
+    "docx_handshape_text": "Uformuj dłoń jak przy I, z wyprostowanym palcem wskazującym i pozostałymi palcami zgiętymi. Następnie wykonaj ruch zgodny z łukiem przedstawionym na tablicy.",
+    "motion": {
+      "type": "arc_up",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Dziecko wybiera jabłko z koszyka.",
+    "voiceover_pl": "J jak jabłko! Nauka może być prosta i przyjemna!",
+    "reference_image": {
+      "file": "/alphabet/j.png",
+      "crop": {
+        "row": 3,
+        "col": 3
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "k",
+    "set": 3,
+    "order": 16,
+    "letter": "K",
+    "keyword": "Kawa",
+    "docx_handshape_text": "Ustaw dwa palce pionowo, zgodnie z rysunkiem K. Pozostałe palce zegnij, a kciuk ułóż przy nich. Wykonaj ruch w lewo zgodnie ze strzałką.",
+    "motion": {
+      "type": "arc_down_left",
+      "confidence": "low",
+      "needs_review": true
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx mówi „w lewo”; tablica pokazuje łuk w dół i w lewo.",
+    "scene": "Barista podaje klientowi kawę.",
+    "voiceover_pl": "K jak kawa! Uczmy się gestów przydatnych każdego dnia!",
+    "reference_image": {
+      "file": "/alphabet/k.png",
+      "crop": {
+        "row": 3,
+        "col": 4
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "l",
+    "set": 3,
+    "order": 17,
+    "letter": "L",
+    "keyword": "Lampa",
+    "docx_handshape_text": "Wyprostuj palec wskazujący pionowo, a kciuk poziomo na bok. Pozostałe trzy palce zegnij. Powstaje charakterystyczny kąt prosty. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba włącza lampę w pokoju.",
+    "voiceover_pl": "L jak lampa! Rozświetlaj świat komunikacją bez barier!",
+    "reference_image": {
+      "file": "/alphabet/l.png",
+      "crop": {
+        "row": 3,
+        "col": 5
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "l-kreska",
+    "set": 3,
+    "order": 18,
+    "letter": "Ł",
+    "keyword": "Łódź",
+    "docx_handshape_text": "Zachowaj układ palców jak na rysunku Ł, z wyprostowanym wskazującym i poziomo wysuniętym kciukiem. Przesuń całą dłoń poziomo w lewo, zgodnie ze strzałką.",
+    "motion": {
+      "type": "left",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Łódź płynie po spokojnej wodzie.",
+    "voiceover_pl": "Ł jak łódź! Każdy znak otwiera nowe możliwości!",
+    "reference_image": {
+      "file": "/alphabet/l-kreska.png",
+      "crop": {
+        "row": 3,
+        "col": 6
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "m",
+    "set": 4,
+    "order": 19,
+    "letter": "M",
+    "keyword": "Mama",
+    "docx_handshape_text": "Ułóż cztery palce poziomo i zegnij je nad kciukiem, tak aby kciuk był częściowo schowany. Dłoń skierowana bokiem, zgodnie z rysunkiem M. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": true,
+    "plate_note": "Opisy kształtu dłoni w .docx wyglądają na niezgodne z tablicą (np. M/N: dłoń płaska, palce poziomo, kciuk w górę, różnica w liczbie wyprostowanych palców; U: zaciśnięta dłoń z palcem skierowanym w bok; Y: układ „rogów” z palcem wskazującym i małym). Obowiązuje kształt dłoni z tablicy; wymaga potwierdzenia nauczyciela.",
+    "scene": "Mama przytula dziecko.",
+    "voiceover_pl": "M jak mama! Naucz się gestu, który możesz pokazać bliskim!",
+    "reference_image": {
+      "file": "/alphabet/m.png",
+      "crop": {
+        "row": 4,
+        "col": 1
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "n",
+    "set": 4,
+    "order": 20,
+    "letter": "N",
+    "keyword": "Nos",
+    "docx_handshape_text": "Zegnij palce nad kciukiem, tworząc układ pokazany przy N. Zwróć uwagę na położenie kciuka, które odróżnia ten znak od M. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": true,
+    "plate_note": "Opisy kształtu dłoni w .docx wyglądają na niezgodne z tablicą (np. M/N: dłoń płaska, palce poziomo, kciuk w górę, różnica w liczbie wyprostowanych palców; U: zaciśnięta dłoń z palcem skierowanym w bok; Y: układ „rogów” z palcem wskazującym i małym). Obowiązuje kształt dłoni z tablicy; wymaga potwierdzenia nauczyciela.",
+    "scene": "Dziecko podczas zabawy wskazuje nos.",
+    "voiceover_pl": "N jak nos! Uczmy się migania przez zabawę!",
+    "reference_image": {
+      "file": "/alphabet/n.png",
+      "crop": {
+        "row": 4,
+        "col": 2
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "n-kreska",
+    "set": 4,
+    "order": 21,
+    "letter": "Ń",
+    "keyword": "Koń",
+    "docx_handshape_text": "Uformuj dłoń dokładnie jak przy Ń na tablicy, zachowując położenie kciuka i czterech palców. Wykonaj krótki ruch pionowo w dół.",
+    "motion": {
+      "type": "down",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Koń podchodzi do człowieka na łące.",
+    "voiceover_pl": "Ń jak koń! Poznawaj polskie znaki i dziel się nimi!",
+    "reference_image": {
+      "file": "/alphabet/n-kreska.png",
+      "crop": {
+        "row": 4,
+        "col": 3
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "o",
+    "set": 4,
+    "order": 22,
+    "letter": "O",
+    "keyword": "Oko",
+    "docx_handshape_text": "Połącz końcówkę kciuka z końcówką palca wskazującego, tworząc okrąg. Pozostałe palce wyprostuj i rozstaw zgodnie z rysunkiem O. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba obserwuje ptaki przez lornetkę.",
+    "voiceover_pl": "O jak oko! Otwórz oczy na komunikację bez barier!",
+    "reference_image": {
+      "file": "/alphabet/o.png",
+      "crop": {
+        "row": 4,
+        "col": 4
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "o-kreska",
+    "set": 4,
+    "order": 23,
+    "letter": "Ó",
+    "keyword": "Ósemka",
+    "docx_handshape_text": "Zachowaj konfigurację O, z kciukiem i palcem wskazującym tworzącymi okrąg. Wykonaj ruch dłoni pionowo w dół, zgodnie ze strzałką.",
+    "motion": {
+      "type": "down",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Dziecko układa osiem klocków.",
+    "voiceover_pl": "Ó jak ósemka! Poznaj kolejny znak polskiego alfabetu migowego!",
+    "reference_image": {
+      "file": "/alphabet/o-kreska.png",
+      "crop": {
+        "row": 4,
+        "col": 5
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "p",
+    "set": 4,
+    "order": 24,
+    "letter": "P",
+    "keyword": "Piłka",
+    "docx_handshape_text": "Ułóż palce w charakterystyczny poziomy, zagięty układ przedstawiony przy P. Zachowaj położenie kciuka i końcówek palców. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Dwie osoby rzucają do siebie piłkę.",
+    "voiceover_pl": "P jak piłka! Podaj dalej wiedzę i ucz innych!",
+    "reference_image": {
+      "file": "/alphabet/p.png",
+      "crop": {
+        "row": 4,
+        "col": 6
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "r",
+    "set": 5,
+    "order": 25,
+    "letter": "R",
+    "keyword": "Rower",
+    "docx_handshape_text": "Wyprostuj palec wskazujący i środkowy pionowo, skrzyżuj je zgodnie z rysunkiem R. Pozostałe palce zegnij. Utrzymuj dłoń nieruchomo.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Rowerzysta rusza na ścieżkę rowerową.",
+    "voiceover_pl": "R jak rower! Rozwijaj komunikację każdego dnia!",
+    "reference_image": {
+      "file": "/alphabet/r.png",
+      "crop": {
+        "row": 5,
+        "col": 1
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "rz",
+    "set": 5,
+    "order": 26,
+    "letter": "RZ",
+    "keyword": "Rzeka",
+    "docx_handshape_text": "Przygotuj układ palców jak przy R. Zachowaj skrzyżowanie dwóch wyprostowanych palców. Wykonaj krótki ruch w lewo, zgodnie ze strzałką przy RZ.",
+    "motion": {
+      "type": "zigzag_left",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx mówi „krótki ruch w lewo”; tablica pokazuje zygzak w lewo.",
+    "scene": "Dziecko obserwuje płynącą rzekę.",
+    "voiceover_pl": "RZ jak rzeka! Poznaj kolejny znak i ucz się dalej!",
+    "reference_image": {
+      "file": "/alphabet/rz.png",
+      "crop": {
+        "row": 5,
+        "col": 2
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "s",
+    "set": 5,
+    "order": 27,
+    "letter": "S",
+    "keyword": "Serce",
+    "docx_handshape_text": "Wyprostuj palce wskazujący, środkowy i serdeczny zgodnie z rysunkiem S. Ustaw kciuk i mały palec w charakterystycznej pozycji. Dłoń nieruchoma.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba przykłada dłoń do serca.",
+    "voiceover_pl": "S jak serce! Komunikacja to także życzliwość i bliskość!",
+    "reference_image": {
+      "file": "/alphabet/s.png",
+      "crop": {
+        "row": 5,
+        "col": 3
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "sz",
+    "set": 5,
+    "order": 28,
+    "letter": "SZ",
+    "keyword": "Szalik",
+    "docx_handshape_text": "Ustaw wyprostowane palce blisko siebie, z kciukiem ułożonym przy dłoni, tak jak na rysunku SZ. Przesuń dłoń poziomo w prawo.",
+    "motion": {
+      "type": "right",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba zakłada szalik przed wyjściem na spacer.",
+    "voiceover_pl": "SZ jak szalik! Poznaj znak, który warto zapamiętać!",
+    "reference_image": {
+      "file": "/alphabet/sz.png",
+      "crop": {
+        "row": 5,
+        "col": 4
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "s-kreska",
+    "set": 5,
+    "order": 29,
+    "letter": "Ś",
+    "keyword": "Światło",
+    "docx_handshape_text": "Uformuj dłoń dokładnie jak na rysunku Ś. Wyprostuj odpowiednie palce, pozostawiając kciuk w pozycji pokazanej na ilustracji. Wykonaj ruch pionowo w dół.",
+    "motion": {
+      "type": "down",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba odsłania zasłony i wpuszcza światło do pokoju.",
+    "voiceover_pl": "Ś jak światło! Niech nauka migania rozświetla naszą komunikację!",
+    "reference_image": {
+      "file": "/alphabet/s-kreska.png",
+      "crop": {
+        "row": 5,
+        "col": 5
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "t",
+    "set": 5,
+    "order": 30,
+    "letter": "T",
+    "keyword": "Telefon",
+    "docx_handshape_text": "Ustaw palce w układzie przedstawionym przy T: rozstawione palce i kciuk ułożony przy dłoni. Zachowaj dokładną konfigurację. Bez dodatkowego ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba odbiera telefon.",
+    "voiceover_pl": "T jak telefon! Komunikujmy się na wiele sposobów!",
+    "reference_image": {
+      "file": "/alphabet/t.png",
+      "crop": {
+        "row": 5,
+        "col": 6
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "u",
+    "set": 6,
+    "order": 31,
+    "letter": "U",
+    "keyword": "Ucho",
+    "docx_handshape_text": "Uformuj dłoń w charakterystyczny zwinięty układ przedstawiony przy U. Palce są zgięte, a kciuk pozostaje w pozycji pokazanej na tablicy. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": true,
+    "plate_note": "Opisy kształtu dłoni w .docx wyglądają na niezgodne z tablicą (np. M/N: dłoń płaska, palce poziomo, kciuk w górę, różnica w liczbie wyprostowanych palców; U: zaciśnięta dłoń z palcem skierowanym w bok; Y: układ „rogów” z palcem wskazującym i małym). Obowiązuje kształt dłoni z tablicy; wymaga potwierdzenia nauczyciela.",
+    "scene": "Osoba uważnie obserwuje rozmówcę.",
+    "voiceover_pl": "U jak ucho! Komunikacja to również uważność na drugiego człowieka!",
+    "reference_image": {
+      "file": "/alphabet/u.png",
+      "crop": {
+        "row": 6,
+        "col": 1
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "w",
+    "set": 6,
+    "order": 32,
+    "letter": "W",
+    "keyword": "Woda",
+    "docx_handshape_text": "Wyprostuj trzy środkowe palce, rozdzielając je lekko. Kciuk i mały palec ustaw w konfiguracji przedstawionej na rysunku W. Bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": "",
+    "scene": "Osoba nalewa wodę do szklanki.",
+    "voiceover_pl": "W jak woda! Uczmy się znaków, które pomagają w życiu!",
+    "reference_image": {
+      "file": "/alphabet/w.png",
+      "crop": {
+        "row": 6,
+        "col": 2
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "y",
+    "set": 6,
+    "order": 33,
+    "letter": "Y",
+    "keyword": "Yeti",
+    "docx_handshape_text": "Wyprostuj kciuk i mały palec, kierując je w przeciwne strony. Pozostałe trzy palce zegnij do wnętrza dłoni. Utrzymuj pozycję bez ruchu.",
+    "motion": {
+      "type": "none",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": true,
+    "plate_note": "Opisy kształtu dłoni w .docx wyglądają na niezgodne z tablicą (np. M/N: dłoń płaska, palce poziomo, kciuk w górę, różnica w liczbie wyprostowanych palców; U: zaciśnięta dłoń z palcem skierowanym w bok; Y: układ „rogów” z palcem wskazującym i małym). Obowiązuje kształt dłoni z tablicy; wymaga potwierdzenia nauczyciela.",
+    "scene": "Dziecko pokazuje rodzicowi zabawkę Yeti.",
+    "voiceover_pl": "Y jak Yeti! Poznaj cały alfabet migowy!",
+    "reference_image": {
+      "file": "/alphabet/y.png",
+      "crop": {
+        "row": 6,
+        "col": 3
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "z",
+    "set": 6,
+    "order": 34,
+    "letter": "Z",
+    "keyword": "Zegar",
+    "docx_handshape_text": "Wyprostuj palec wskazujący pionowo. Pozostałe palce zegnij, a kciuk ułóż przy nich. Następnie wykonaj krótki ruch w lewo zgodnie ze strzałką.",
+    "motion": {
+      "type": "zigzag_left",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx mówi „krótki ruch w lewo”; tablica pokazuje zygzak w lewo.",
+    "scene": "Osoba spogląda na zegar.",
+    "voiceover_pl": "Z jak zegar! Nie odkładaj nauki na później!",
+    "reference_image": {
+      "file": "/alphabet/z.png",
+      "crop": {
+        "row": 6,
+        "col": 4
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "z-kreska",
+    "set": 6,
+    "order": 35,
+    "letter": "Ź",
+    "keyword": "Źródło",
+    "docx_handshape_text": "Uformuj palce jak na ostatnim rysunku tablicy. Zachowaj wyprostowany palec wskazujący i układ pozostałych palców. Wykonaj ruch zgodny z zakrzywioną strzałką.",
+    "motion": {
+      "type": "zigzag_down",
+      "confidence": "low",
+      "needs_review": true
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx zamienia Ź i Ż miejscami i przypisuje pętlę do Ź; według tablicy pętlę ma Ż, a Ź krótki zygzak w dół.",
+    "scene": "Woda wypływa ze źródła w lesie.",
+    "voiceover_pl": "Ź jak źródło! Zostań źródłem wiedzy dla innych!",
+    "reference_image": {
+      "file": "/alphabet/z-kreska.png",
+      "crop": {
+        "row": 6,
+        "col": 5
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  },
+  {
+    "schema_version": 1,
+    "id": "z-kropka",
+    "set": 6,
+    "order": 36,
+    "letter": "Ż",
+    "keyword": "Żaba",
+    "docx_handshape_text": "Zachowaj konfigurację palców z rysunku Ż, z wyprostowanym palcem wskazującym i pozostałymi zgiętymi. Wykonaj ruch zaznaczony na ilustracji, nie zmieniając ułożenia palców.",
+    "motion": {
+      "type": "loop",
+      "confidence": "high",
+      "needs_review": false
+    },
+    "handshape_needs_review": false,
+    "plate_note": ".docx zamienia Ź i Ż miejscami i przypisuje pętlę do Ź; według tablicy pętlę ma Ż, a Ź krótki zygzak w dół.",
+    "scene": "Żaba siedzi na liściu przy stawie.",
+    "voiceover_pl": "Ż jak żaba! Każdy znak to nowa przygoda!",
+    "reference_image": {
+      "file": "/alphabet/z-kropka.png",
+      "crop": {
+        "row": 6,
+        "col": 6
+      },
+      "attribution": "Tablica dostarczona przez nauczyciela akademickiego (logo na tablicy: migowe love)"
+    },
+    "video": {
+      "status": "draft",
+      "url": null,
+      "duration_s": null
+    },
+    "review": {
+      "matches_teacher_plate": false,
+      "checked_by": null,
+      "notes": ""
+    }
+  }
+]

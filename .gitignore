@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.foxora-check/
+*.tsbuildinfo
+
+# Sekrety lokalne: nigdy nie commituj
+.env
+.env.*
+!.env.example
+
+# Generowane przez `npm run setup` (postinstall): WASM kopiowany z node_modules, model pobierany
+public/mediapipe/
+public/models/
+.foxora/
